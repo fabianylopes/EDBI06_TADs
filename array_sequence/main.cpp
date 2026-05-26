@@ -2,7 +2,6 @@
 #include "ArraySequence.h"
 
 int main() {
-
     ArraySequence arr;
 
     // Inserindo [10, 20, 30, 40]

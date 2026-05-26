@@ -13,7 +13,6 @@ Conjunto::~Conjunto() {
 }
 
 void Conjunto::redimensionar() {
-
     capacidade *= 2;
 
     int* novoArray = new int[capacidade];
@@ -28,7 +27,6 @@ void Conjunto::redimensionar() {
 }
 
 bool Conjunto::contains(int elem) {
-
     for (int i = 0; i < tamanho; i++) {
 
         if (dados[i] == elem) {
@@ -40,7 +38,6 @@ bool Conjunto::contains(int elem) {
 }
 
 void Conjunto::add(int elem) {
-
     if (contains(elem)) {
         return;
     }
@@ -55,7 +52,6 @@ void Conjunto::add(int elem) {
 }
 
 void Conjunto::remove(int elem) {
-
     int pos = -1;
 
     for (int i = 0; i < tamanho; i++) {
@@ -79,26 +75,27 @@ void Conjunto::remove(int elem) {
 }
 
 void Conjunto::print() {
-
     std::cout << "{ ";
 
     for (int i = 0; i < tamanho; i++) {
-        std::cout << dados[i] << " ";
+        if (i > 0) {
+            std::cout << ", ";
+        }
+
+        std::cout << dados[i];
     }
 
-    std::cout << "}" << std::endl;
+    std::cout << " }" << std::endl;
 }
 
 Conjunto Conjunto::unionSet(Conjunto& outro) {
 
     Conjunto resultado;
 
-    // Adiciona os elementos do conjunto atual
     for (int i = 0; i < tamanho; i++) {
         resultado.add(dados[i]);
     }
 
-    // Adiciona os elementos do outro conjunto
     for (int i = 0; i < outro.tamanho; i++) {
         resultado.add(outro.dados[i]);
     }

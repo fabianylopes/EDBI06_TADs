@@ -70,19 +70,19 @@ array_sequence/
 ## TAD Sequência
 
 ```bash
-g++ -Wall -std=c++17 main.cpp Sequencia.cpp -o programa
+g++ -Wall -std=c++17 main.cpp Sequencia.cpp -o tad_sequencia
 ```
 
 ## TAD Conjunto
 
 ```bash
-g++ -Wall -std=c++17 main.cpp Conjunto.cpp -o programa
+g++ -Wall -std=c++17 main.cpp Conjunto.cpp -o tad_conjunto
 ```
 
 ## Array Sequence
 
 ```bash
-g++ -Wall -std=c++17 main.cpp ArraySequence.cpp -o programa
+g++ -Wall -std=c++17 main.cpp ArraySequence.cpp -o array_sequence
 ```
 
 ---

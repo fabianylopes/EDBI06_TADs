@@ -11,15 +11,11 @@ private:
 
 public:
     Sequencia();
-
     ~Sequencia();
 
     void insert(int pos, int elem);
-
     void remove(int pos);
-
     int get(int pos);
-
     void print();
 };
 

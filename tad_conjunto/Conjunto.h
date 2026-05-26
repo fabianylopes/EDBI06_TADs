@@ -12,17 +12,13 @@ private:
 
 public:
     Conjunto();
-
     ~Conjunto();
 
     void add(int elem);
-
     void remove(int elem);
-
     bool contains(int elem);
 
     Conjunto unionSet(Conjunto& outro);
-
     Conjunto intersection(Conjunto& outro);
 
     void print();

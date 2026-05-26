@@ -46,7 +46,6 @@ void Sequencia::insert(int pos, int elem) {
 }
 
 void Sequencia::remove(int pos) {
-
     if (pos < 1 || pos > tamanho) {
         std::cout << "Posição inválida!" << std::endl;
         return;
@@ -62,7 +61,6 @@ void Sequencia::remove(int pos) {
 }
 
 int Sequencia::get(int pos) {
-
     if (pos < 0 || pos >= tamanho) {
         std::cout << "Posição inválida!" << std::endl;
         return -1;
@@ -72,7 +70,6 @@ int Sequencia::get(int pos) {
 }
 
 void Sequencia::print() {
-
     std::cout << "[ ";
 
     for (int i = 0; i < tamanho; i++) {

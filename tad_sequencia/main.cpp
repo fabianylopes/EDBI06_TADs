@@ -2,7 +2,6 @@
 #include "Sequencia.h"
 
 int main() {
-
     Sequencia sequencia;
 
     // Inserindo 10 elementos
@@ -10,14 +9,15 @@ int main() {
         sequencia.insert(i, (i + 1) * 10);
     }
 
-    std::cout << "Sequencia inicial:" << std::endl;
+    std::cout << "Sequência inicial:" << std::endl;
     sequencia.print();
 
     // Removendo 2 elementos do meio
     sequencia.remove(4);
     sequencia.remove(4);
 
-    std::cout << "Sequencia apos remocoes:" << std::endl;
+    std::cout << "\n";
+    std::cout << "Sequência após remoções:" << std::endl;
     sequencia.print();
 
     return 0;

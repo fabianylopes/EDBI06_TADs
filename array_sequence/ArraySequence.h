@@ -12,21 +12,14 @@ private:
 
 public:
     ArraySequence();
-
     ~ArraySequence();
 
     void pushBack(int value);
-
     void pushFront(int value);
-
     void insert(int pos, int value);
-
     void remove(int pos);
-
     int find(int value);
-
     int size();
-
     void print();
 };
 

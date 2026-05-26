@@ -2,7 +2,6 @@
 #include "ArraySequence.h"
 
 ArraySequence::ArraySequence() {
-
     capacidade = 5;
     tamanho = 0;
 
@@ -14,7 +13,6 @@ ArraySequence::~ArraySequence() {
 }
 
 void ArraySequence::redimensionar() {
-
     capacidade *= 2;
 
     int* novoArray = new int[capacidade];
@@ -29,7 +27,6 @@ void ArraySequence::redimensionar() {
 }
 
 void ArraySequence::pushBack(int value) {
-
     if (tamanho == capacidade) {
         redimensionar();
     }
@@ -40,7 +37,6 @@ void ArraySequence::pushBack(int value) {
 }
 
 void ArraySequence::pushFront(int value) {
-
     if (tamanho == capacidade) {
         redimensionar();
     }
@@ -55,8 +51,7 @@ void ArraySequence::pushFront(int value) {
 }
 
 void ArraySequence::insert(int pos, int value) {
-
-    if (pos < 0 || pos > tamanho) {
+    if (pos < 1 || pos > tamanho + 1) {
         std::cout << "Posição inválida!" << std::endl;
         return;
     }
@@ -65,23 +60,26 @@ void ArraySequence::insert(int pos, int value) {
         redimensionar();
     }
 
-    for (int i = tamanho; i > pos; i--) {
+    int indice = pos - 1;
+
+    for (int i = tamanho; i > indice; i--) {
         dados[i] = dados[i - 1];
     }
 
-    dados[pos] = value;
+    dados[indice] = value;
 
     tamanho++;
 }
 
 void ArraySequence::remove(int pos) {
-
-    if (pos < 0 || pos >= tamanho) {
+    if (pos < 1 || pos > tamanho) {
         std::cout << "Posição inválida!" << std::endl;
         return;
     }
 
-    for (int i = pos; i < tamanho - 1; i++) {
+    int indice = pos - 1;
+
+    for (int i = indice; i < tamanho - 1; i++) {
         dados[i] = dados[i + 1];
     }
 
@@ -89,11 +87,10 @@ void ArraySequence::remove(int pos) {
 }
 
 int ArraySequence::find(int value) {
-
     for (int i = 0; i < tamanho; i++) {
 
         if (dados[i] == value) {
-            return i;
+            return i + 1;
         }
     }
 
@@ -105,7 +102,6 @@ int ArraySequence::size() {
 }
 
 void ArraySequence::print() {
-
     std::cout << "[ ";
 
     for (int i = 0; i < tamanho; i++) {
