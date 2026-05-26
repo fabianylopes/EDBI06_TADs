@@ -87,18 +87,3 @@ g++ -Wall -std=c++17 main.cpp ArraySequence.cpp -o array_sequence
 
 ---
 
-# Como Executar
-
-Linux/macOS:
-
-```bash
-./programa
-```
-
-Windows:
-
-```bash
-programa.exe
-```
-
----
